@@ -1,0 +1,2 @@
+-r core.txt
+ctypeslib2>=2.4

@@ -1,0 +1,19 @@
+rate_hz: 90
+window: 90
+confidence_threshold: 0.85
+stable_frames: 10
+position_tolerance_mm: 5.0
+orientation_tolerance_deg: 1.0
+phase_mismatch_limit: 0.05
+alpha_base_transit: 0.7
+alpha_base_precision: 0.3
+consistency_scale: 0.5
+phase_mode: exp
+log_root: logs
+sdk:
+  kinova_enabled: false
+  nokov_enabled: false
+paths:
+  hmtcn_ckpt: outputs/hmtcn/best.pt
+  hacvae_ckpt: outputs/hacvae/best.pt
+  device: cpu

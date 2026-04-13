@@ -1,0 +1,13 @@
+seed: 42
+batch_size: 64
+epochs: 120
+lr: 0.001
+weight_decay: 0.0001
+beta: 0.01
+lambda_align: 0.5
+lambda_style: 0.8
+latent_dim: 32
+hidden_dim: 256
+cond_dim: 16
+num_basis: 20
+num_workers: 0
